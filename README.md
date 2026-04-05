@@ -10,7 +10,9 @@ An end-to-end computer vision script that uses YOLOv8 and OpenCV to detect, trac
 * **Automated Export:** Encodes and saves the annotated output as an MP4 file.
 
 ## Demonstration
-*(Upload a short GIF or a screenshot of your dashboard.mp4 running here!)*
+
+[Results](https://github.com/user-attachments/assets/fbe6cf13-7188-4859-9d29-7268aa62a036)
+
 
 ## How to Run
 1. Install dependencies: `pip install ultralytics opencv-python`
