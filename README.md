@@ -9,9 +9,6 @@ An end-to-end computer vision script that uses YOLOv8 and OpenCV to detect, trac
 * **Live Dashboard:** Renders a real-time Heads-Up Display (HUD) showing the current traffic count.
 * **Automated Export:** Encodes and saves the annotated output as an MP4 file.
 
-## Demonstration
-
-[Results](https://github.com/user-attachments/assets/fbe6cf13-7188-4859-9d29-7268aa62a036)
 
 
 ## How to Run
